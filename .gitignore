@@ -1,0 +1,10 @@
+build/
+build-*/
+cmake-build-*/
+install/
+compile_commands.json
+.cache/
+.DS_Store
+*.o
+*.a
+*.dylib
